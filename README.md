@@ -2,9 +2,9 @@
 
 Game tower defense 3D naga vs zombie. Semua aset visual utama dibuat 3D di Blender: naga, zombie, map/tempat, properti, dan VFX skill partikel.
 
-## Aset pertama: Naga Api + Aura
+## Aset pertama: Pyroxis — Naga Api Rarity Legend + Aura
 
-`assets/dragons/fire-dragon/` berisi naga api kepala v2 yang disetujui Vage: badan ramping, kepala naga redesain, aura api mengikuti kontur tubuh, 420 partikel bara, 110 kristal melayang, aliran energi, kabut tipis, glow mata/tanduk/frill/sayap/cakar/ekor, timeline 1-120.
+`assets/dragons/fire-dragon/` berisi **Pyroxis**, naga api rarity **Legend** kepala v2 yang disetujui Vage. Tiap naga Dragonfall diberi nama sendiri-sendiri; elemen hanya jenisnya. Pyroxis: badan ramping, kepala naga redesain, aura api mengikuti kontur tubuh, 420 partikel bara, 110 kristal melayang, aliran energi, kabut tipis, glow mata/tanduk/frill/sayap/cakar/ekor, timeline 1-120.
 
 - `blender/` — file .blend dan script pembangun
 - `exports/` — GLB dan FBX untuk engine game
@@ -30,7 +30,7 @@ docs/
 
 ## Rencana
 
-1. Naga api + aura (selesai, aset pertama)
+1. Pyroxis, naga api Legend + aura (selesai, aset pertama)
 2. Animasi idle di tempat: buntut, kaki 4 jari, kepala
 3. Satu map 3D + satu zombie + skill api dipasang ke game, tes performa HP
 4. Naga, zombie, map, dan elemen lain satu per satu, anatomi tiap naga berbeda
