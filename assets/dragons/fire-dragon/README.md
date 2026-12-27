@@ -1,3 +1,7 @@
+# Pyroxis — Naga Api Rarity Legend
+
+Nama: **Pyroxis**. Elemen: Api. Rarity: **Legend**.
+
 # Dragon Head v2 — kepala desain ulang, badan lama dipertahankan
 
 Penilaian Vage: model chibi gaya referensi "jelek banget, malah lebih baik
